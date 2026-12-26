@@ -1,6 +1,6 @@
 [package]
 name = "torso-money-ffi"
-version = "0.2.0"
+version = "0.2.1"
 description = "UniFFI bindings for torso-money, for WebAssembly and React Native"
 edition.workspace = true
 rust-version.workspace = true

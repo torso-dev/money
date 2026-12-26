@@ -1033,7 +1033,7 @@ dependencies = [
 
 [[package]]
 name = "torso-money"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "proptest",
  "rust_decimal",
@@ -1044,7 +1044,7 @@ dependencies = [
 
 [[package]]
 name = "torso-money-cli"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "anyhow",
  "assert_cmd",
@@ -1058,7 +1058,7 @@ dependencies = [
 
 [[package]]
 name = "torso-money-ffi"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "thiserror",
  "torso-money",

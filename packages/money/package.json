@@ -1,6 +1,6 @@
 {
   "name": "@torso/money",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Exact money maths in the browser, Node.js, Cloudflare Workers and React Native",
   "keywords": [
     "accounting",

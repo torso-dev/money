@@ -1,6 +1,6 @@
 [package]
 name = "torso-money"
-version = "0.2.0"
+version = "0.2.1"
 description = "Exact decimal money maths: rounding, cash rounding, splitting, tax and currency conversion"
 edition.workspace = true
 rust-version.workspace = true
