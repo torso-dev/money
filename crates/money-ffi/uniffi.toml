@@ -1,0 +1,9 @@
+# Swift and Kotlin (scripts/money-bindings.sh). React Native and the web use ubrn
+# (packages/money/ubrn.config.yaml) and ignore this file.
+[bindings.kotlin]
+package_name = "dev.torso.money"
+cdylib_name = "torso_money_ffi"
+
+[bindings.swift]
+module_name = "TorsoMoney"
+ffi_module_name = "TorsoMoneyFFI"

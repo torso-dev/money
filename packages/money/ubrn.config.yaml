@@ -1,0 +1,26 @@
+# uniffi-bindgen-react-native: one Rust crate, two hosts.
+#   wasm2 → src/generated/wasm (web and Node, through @ubjs/wasm)
+#   jsi2  → src/generated/jsi  (React Native, through @ubjs/react-native)
+# The generated TypeScript is committed; scripts/build.ts regenerates it.
+rust:
+  directory: ../..
+  manifestPath: crates/money-ffi/Cargo.toml
+wasm2:
+  ts: src/generated/wasm
+jsi2:
+  ts: src/generated/jsi
+  androidTargets: [arm64-v8a, x86_64]
+  minIosVersion: "15.1"
+  bundleIdPrefix: dev.torso.money
+android:
+  directory: android
+  # Set here rather than through package.json's codegenConfig: Money has no TurboModule spec (the
+  # player owns the native code), and a codegenConfig makes autolinking include a spec header
+  # that is never generated.
+  packageName: dev.torso.money
+  apiLevel: 29
+ios:
+  directory: ios
+# `ubrn generate jsi2 all` writes React Native's loader here; src/index.ts is the public API.
+turboModule:
+  entrypoint: src/ffi.native.ts

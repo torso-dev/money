@@ -1,0 +1,4 @@
+# cargo-fuzz needs nightly (for -Zsanitizer and libFuzzer's instrumentation).
+[toolchain]
+channel = "nightly"
+profile = "minimal"

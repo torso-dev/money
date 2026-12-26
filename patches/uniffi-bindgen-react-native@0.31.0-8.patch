@@ -1,0 +1,19 @@
+diff --git a/crates/ubrn_cli/templates/jsi2/jsi2-build.gradle b/crates/ubrn_cli/templates/jsi2/jsi2-build.gradle
+index 7528ed50f727567c8c4c998812b8c5502c80f9da..5ff4acce608c3fa09a96073f0028c3a34795dafc 100644
+--- a/crates/ubrn_cli/templates/jsi2/jsi2-build.gradle
++++ b/crates/ubrn_cli/templates/jsi2/jsi2-build.gradle
+@@ -18,11 +18,11 @@ def getExtOrDefault(name, fallback) {
+ 
+ android {
+   namespace "{{ package_name }}"
+-  compileSdkVersion getExtOrDefault("compileSdkVersion", 35)
++  compileSdkVersion getExtOrDefault("compileSdkVersion", 37)
+ 
+   defaultConfig {
+-    minSdkVersion getExtOrDefault("minSdkVersion", 24)
+-    targetSdkVersion getExtOrDefault("targetSdkVersion", 34)
++    minSdkVersion getExtOrDefault("minSdkVersion", {{ self.config.project.android.api_level }})
++    targetSdkVersion getExtOrDefault("targetSdkVersion", 37)
+     // jniLibs/ decides which ABIs ship: `ubrn build jsi2 android` wipes and
+     // rewrites it with exactly the ABIs it built. Filtering here would only
+     // let a mismatched build silently drop a dlopen target.

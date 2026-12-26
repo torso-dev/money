@@ -1,0 +1,8 @@
+node_modules/
+target/
+dist/
+
+# Built, not committed: the WebAssembly and the phone binaries.
+packages/money/src/generated/wasm/*.wasm
+packages/money/android/src/main/jniLibs/
+packages/money/ios/

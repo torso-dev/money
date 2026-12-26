@@ -1,0 +1,10 @@
+packages:
+  - packages/*
+
+allowBuilds:
+  esbuild: true
+  workerd: true
+
+patchedDependencies:
+  # Android SDK fallbacks in the generated build.gradle that match this package's.
+  uniffi-bindgen-react-native@0.31.0-8: patches/uniffi-bindgen-react-native@0.31.0-8.patch

@@ -1,0 +1,3180 @@
+[
+  {
+    "code": "ADP",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Andorran Peseta",
+    "numeric": "020",
+    "regions": [],
+    "withdrawn": "2003-07"
+  },
+  {
+    "code": "AED",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "UAE Dirham",
+    "numeric": "784",
+    "regions": [
+      "AE"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "AFA",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Afghani",
+    "numeric": "004",
+    "regions": [],
+    "withdrawn": "2003-01"
+  },
+  {
+    "code": "AFN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Afghani",
+    "numeric": "971",
+    "regions": [
+      "AF"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ALK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Old Lek",
+    "numeric": "008",
+    "regions": [],
+    "withdrawn": "1989-12"
+  },
+  {
+    "code": "ALL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Lek",
+    "numeric": "008",
+    "regions": [
+      "AL"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "AMD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Armenian Dram",
+    "numeric": "051",
+    "regions": [
+      "AM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ANG",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Netherlands Antillean Guilder",
+    "numeric": "532",
+    "regions": [],
+    "withdrawn": "2025-03"
+  },
+  {
+    "code": "AOA",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Kwanza",
+    "numeric": "973",
+    "regions": [
+      "AO"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "AOK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Kwanza",
+    "numeric": "024",
+    "regions": [],
+    "withdrawn": "1991-03"
+  },
+  {
+    "code": "AON",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "New Kwanza",
+    "numeric": "024",
+    "regions": [],
+    "withdrawn": "2000-02"
+  },
+  {
+    "code": "AOR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Kwanza Reajustado",
+    "numeric": "982",
+    "regions": [],
+    "withdrawn": "2000-02"
+  },
+  {
+    "code": "ARA",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Austral",
+    "numeric": "032",
+    "regions": [],
+    "withdrawn": "1992-01"
+  },
+  {
+    "code": "ARP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Peso Argentino",
+    "numeric": "032",
+    "regions": [],
+    "withdrawn": "1985-07"
+  },
+  {
+    "code": "ARS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Argentine Peso",
+    "numeric": "032",
+    "regions": [
+      "AR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ARY",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Peso",
+    "numeric": "032",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "ATS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Schilling",
+    "numeric": "040",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "AUD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Australian Dollar",
+    "numeric": "036",
+    "regions": [
+      "AU",
+      "CC",
+      "CX",
+      "HM",
+      "KI",
+      "NF",
+      "NR",
+      "TV"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "AWG",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Aruban Florin",
+    "numeric": "533",
+    "regions": [
+      "AW"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "AYM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Azerbaijan Manat",
+    "numeric": "945",
+    "regions": [],
+    "withdrawn": "2005-10"
+  },
+  {
+    "code": "AZM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Azerbaijanian Manat",
+    "numeric": "031",
+    "regions": [],
+    "withdrawn": "2005-12"
+  },
+  {
+    "code": "AZN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Azerbaijan Manat",
+    "numeric": "944",
+    "regions": [
+      "AZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BAD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Dinar",
+    "numeric": "070",
+    "regions": [],
+    "withdrawn": "1998-07"
+  },
+  {
+    "code": "BAM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Convertible Mark",
+    "numeric": "977",
+    "regions": [
+      "BA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BBD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Barbados Dollar",
+    "numeric": "052",
+    "regions": [
+      "BB"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BDT",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Taka",
+    "numeric": "050",
+    "regions": [
+      "BD"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BEC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Convertible Franc",
+    "numeric": "993",
+    "regions": [],
+    "withdrawn": "1990-03"
+  },
+  {
+    "code": "BEF",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Belgian Franc",
+    "numeric": "056",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "BEL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Financial Franc",
+    "numeric": "992",
+    "regions": [],
+    "withdrawn": "1990-03"
+  },
+  {
+    "code": "BGJ",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Lev A/52",
+    "numeric": "100",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "BGK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Lev A/62",
+    "numeric": "100",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "BGL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Lev",
+    "numeric": "100",
+    "regions": [],
+    "withdrawn": "2003-11"
+  },
+  {
+    "code": "BGN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Bulgarian Lev",
+    "numeric": "975",
+    "regions": [],
+    "withdrawn": "2026-01"
+  },
+  {
+    "code": "BHD",
+    "minorUnits": 3,
+    "minorUnitsFrom": "iso",
+    "name": "Bahraini Dinar",
+    "numeric": "048",
+    "regions": [
+      "BH"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BIF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Burundi Franc",
+    "numeric": "108",
+    "regions": [
+      "BI"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BMD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Bermudian Dollar",
+    "numeric": "060",
+    "regions": [
+      "BM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BND",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Brunei Dollar",
+    "numeric": "096",
+    "regions": [
+      "BN"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BOB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Boliviano",
+    "numeric": "068",
+    "regions": [
+      "BO"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BOP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Peso boliviano",
+    "numeric": "068",
+    "regions": [],
+    "withdrawn": "1987-02"
+  },
+  {
+    "code": "BOV",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Mvdol",
+    "numeric": "984",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "BRB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Cruzeiro",
+    "numeric": "076",
+    "regions": [],
+    "withdrawn": "1986-03"
+  },
+  {
+    "code": "BRC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Cruzado",
+    "numeric": "076",
+    "regions": [],
+    "withdrawn": "1989-02"
+  },
+  {
+    "code": "BRE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Cruzeiro",
+    "numeric": "076",
+    "regions": [],
+    "withdrawn": "1993-03"
+  },
+  {
+    "code": "BRL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Brazilian Real",
+    "numeric": "986",
+    "regions": [
+      "BR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BRN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "New Cruzado",
+    "numeric": "076",
+    "regions": [],
+    "withdrawn": "1990-03"
+  },
+  {
+    "code": "BRR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Cruzeiro Real",
+    "numeric": "987",
+    "regions": [],
+    "withdrawn": "1994-07"
+  },
+  {
+    "code": "BSD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Bahamian Dollar",
+    "numeric": "044",
+    "regions": [
+      "BS"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BTN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Ngultrum",
+    "numeric": "064",
+    "regions": [
+      "BT"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BUK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Kyat",
+    "numeric": "104",
+    "regions": [],
+    "withdrawn": "1990-02"
+  },
+  {
+    "code": "BWP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Pula",
+    "numeric": "072",
+    "regions": [
+      "BW"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BYB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Belarusian Ruble",
+    "numeric": "112",
+    "regions": [],
+    "withdrawn": "2001-01"
+  },
+  {
+    "code": "BYN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Belarusian Ruble",
+    "numeric": "933",
+    "regions": [
+      "BY"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "BYR",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Belarusian Ruble",
+    "numeric": "974",
+    "regions": [],
+    "withdrawn": "2017-01"
+  },
+  {
+    "code": "BZD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Belize Dollar",
+    "numeric": "084",
+    "regions": [
+      "BZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "CAD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Canadian Dollar",
+    "numeric": "124",
+    "regions": [
+      "CA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "CDF",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Congolese Franc",
+    "numeric": "976",
+    "regions": [
+      "CD"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "CHC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "WIR Franc (for electronic)",
+    "numeric": "948",
+    "regions": [],
+    "withdrawn": "2004-11"
+  },
+  {
+    "code": "CHE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "WIR Euro",
+    "numeric": "947",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "CHF",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Swiss Franc",
+    "numeric": "756",
+    "regions": [
+      "CH",
+      "LI"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "CHW",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "WIR Franc",
+    "numeric": "948",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "CLF",
+    "minorUnits": 4,
+    "minorUnitsFrom": "iso",
+    "name": "Unidad de Fomento",
+    "numeric": "990",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "CLP",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Chilean Peso",
+    "numeric": "152",
+    "regions": [
+      "CL"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "CNY",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Yuan Renminbi",
+    "numeric": "156",
+    "regions": [
+      "CN"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "COP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Colombian Peso",
+    "numeric": "170",
+    "regions": [
+      "CO"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "COU",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Unidad de Valor Real",
+    "numeric": "970",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "CRC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Costa Rican Colon",
+    "numeric": "188",
+    "regions": [
+      "CR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "CSD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Serbian Dinar",
+    "numeric": "891",
+    "regions": [],
+    "withdrawn": "2006-10"
+  },
+  {
+    "code": "CSJ",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Krona A/53",
+    "numeric": "203",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "CSK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Koruna",
+    "numeric": "200",
+    "regions": [],
+    "withdrawn": "1993-03"
+  },
+  {
+    "code": "CUC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Peso Convertible",
+    "numeric": "931",
+    "regions": [],
+    "withdrawn": "2021-06"
+  },
+  {
+    "code": "CUP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Cuban Peso",
+    "numeric": "192",
+    "regions": [
+      "CU"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "CVE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Cabo Verde Escudo",
+    "numeric": "132",
+    "regions": [
+      "CV"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "CYP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Cyprus Pound",
+    "numeric": "196",
+    "regions": [],
+    "withdrawn": "2008-01"
+  },
+  {
+    "code": "CZK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Czech Koruna",
+    "numeric": "203",
+    "regions": [
+      "CZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "DDM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Mark der DDR",
+    "numeric": "278",
+    "regions": [],
+    "withdrawn": "1990-09"
+  },
+  {
+    "code": "DEM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Deutsche Mark",
+    "numeric": "276",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "DJF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Djibouti Franc",
+    "numeric": "262",
+    "regions": [
+      "DJ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "DKK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Danish Krone",
+    "numeric": "208",
+    "regions": [
+      "DK",
+      "FO",
+      "GL"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "DOP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Dominican Peso",
+    "numeric": "214",
+    "regions": [
+      "DO"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "DZD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Algerian Dinar",
+    "numeric": "012",
+    "regions": [
+      "DZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ECS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Sucre",
+    "numeric": "218",
+    "regions": [],
+    "withdrawn": "2000-09"
+  },
+  {
+    "code": "ECV",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Unidad de Valor Constante (UVC)",
+    "numeric": "983",
+    "regions": [],
+    "withdrawn": "2000-09"
+  },
+  {
+    "code": "EEK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Kroon",
+    "numeric": "233",
+    "regions": [],
+    "withdrawn": "2011-01"
+  },
+  {
+    "code": "EGP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Egyptian Pound",
+    "numeric": "818",
+    "regions": [
+      "EG"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ERN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Nakfa",
+    "numeric": "232",
+    "regions": [
+      "ER"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ESA",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Spanish Peseta",
+    "numeric": "996",
+    "regions": [],
+    "withdrawn": "1981"
+  },
+  {
+    "code": "ESB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "\"A\" Account (convertible Peseta Account)",
+    "numeric": "995",
+    "regions": [],
+    "withdrawn": "1994-12"
+  },
+  {
+    "code": "ESP",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Spanish Peseta",
+    "numeric": "724",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "ETB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Ethiopian Birr",
+    "numeric": "230",
+    "regions": [
+      "ET"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "EUR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Euro",
+    "numeric": "978",
+    "regions": [
+      "AD",
+      "AT",
+      "AX",
+      "BE",
+      "BG",
+      "BL",
+      "CY",
+      "DE",
+      "EA",
+      "EE",
+      "ES",
+      "EU",
+      "FI",
+      "FR",
+      "GF",
+      "GP",
+      "GR",
+      "HR",
+      "IC",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MC",
+      "ME",
+      "MF",
+      "MQ",
+      "MT",
+      "NL",
+      "PM",
+      "PT",
+      "RE",
+      "SI",
+      "SK",
+      "SM",
+      "TF",
+      "VA",
+      "XK",
+      "YT"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "FIM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Markka",
+    "numeric": "246",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "FJD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Fiji Dollar",
+    "numeric": "242",
+    "regions": [
+      "FJ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "FKP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Falkland Islands Pound",
+    "numeric": "238",
+    "regions": [
+      "FK"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "FRF",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "French Franc",
+    "numeric": "250",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "GBP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Pound Sterling",
+    "numeric": "826",
+    "regions": [
+      "GB",
+      "GG",
+      "GS",
+      "IM",
+      "JE",
+      "TA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "GEK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Georgian Coupon",
+    "numeric": "268",
+    "regions": [],
+    "withdrawn": "1995-10"
+  },
+  {
+    "code": "GEL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Lari",
+    "numeric": "981",
+    "regions": [
+      "GE"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "GHC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Cedi",
+    "numeric": "288",
+    "regions": [],
+    "withdrawn": "2008-01"
+  },
+  {
+    "code": "GHP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Ghana Cedi",
+    "numeric": "939",
+    "regions": [],
+    "withdrawn": "2007-06"
+  },
+  {
+    "code": "GHS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Ghana Cedi",
+    "numeric": "936",
+    "regions": [
+      "GH"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "GIP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Gibraltar Pound",
+    "numeric": "292",
+    "regions": [
+      "GI"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "GMD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Dalasi",
+    "numeric": "270",
+    "regions": [
+      "GM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "GNE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Syli",
+    "numeric": "324",
+    "regions": [],
+    "withdrawn": "1989-12"
+  },
+  {
+    "code": "GNF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Guinean Franc",
+    "numeric": "324",
+    "regions": [
+      "GN"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "GNS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Syli",
+    "numeric": "324",
+    "regions": [],
+    "withdrawn": "1986-02"
+  },
+  {
+    "code": "GQE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Ekwele",
+    "numeric": "226",
+    "regions": [],
+    "withdrawn": "1986-06"
+  },
+  {
+    "code": "GRD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Drachma",
+    "numeric": "300",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "GTQ",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Quetzal",
+    "numeric": "320",
+    "regions": [
+      "GT"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "GWE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Guinea Escudo",
+    "numeric": "624",
+    "regions": [],
+    "withdrawn": "1981"
+  },
+  {
+    "code": "GWP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Guinea-Bissau Peso",
+    "numeric": "624",
+    "regions": [],
+    "withdrawn": "1997-05"
+  },
+  {
+    "code": "GYD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Guyana Dollar",
+    "numeric": "328",
+    "regions": [
+      "GY"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "HKD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Hong Kong Dollar",
+    "numeric": "344",
+    "regions": [
+      "HK"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "HNL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Lempira",
+    "numeric": "340",
+    "regions": [
+      "HN"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "HRD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Croatian Dinar",
+    "numeric": "191",
+    "regions": [],
+    "withdrawn": "1995-01"
+  },
+  {
+    "code": "HRK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Kuna",
+    "numeric": "191",
+    "regions": [],
+    "withdrawn": "2023-01"
+  },
+  {
+    "code": "HTG",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Gourde",
+    "numeric": "332",
+    "regions": [
+      "HT"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "HUF",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Forint",
+    "numeric": "348",
+    "regions": [
+      "HU"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "IDR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Rupiah",
+    "numeric": "360",
+    "regions": [
+      "ID"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "IEP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Irish Pound",
+    "numeric": "372",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "ILP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Pound",
+    "numeric": "376",
+    "regions": [],
+    "withdrawn": "1981"
+  },
+  {
+    "code": "ILR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Old Shekel",
+    "numeric": "376",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "ILS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "New Israeli Sheqel",
+    "numeric": "376",
+    "regions": [
+      "IL",
+      "PS"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "INR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Indian Rupee",
+    "numeric": "356",
+    "regions": [
+      "BT",
+      "IN"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "IQD",
+    "minorUnits": 3,
+    "minorUnitsFrom": "iso",
+    "name": "Iraqi Dinar",
+    "numeric": "368",
+    "regions": [
+      "IQ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "IRR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Iranian Rial",
+    "numeric": "364",
+    "regions": [
+      "IR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ISJ",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Old Krona",
+    "numeric": "352",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "ISK",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Iceland Krona",
+    "numeric": "352",
+    "regions": [
+      "IS"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ITL",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Italian Lira",
+    "numeric": "380",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "JMD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Jamaican Dollar",
+    "numeric": "388",
+    "regions": [
+      "JM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "JOD",
+    "minorUnits": 3,
+    "minorUnitsFrom": "iso",
+    "name": "Jordanian Dinar",
+    "numeric": "400",
+    "regions": [
+      "JO",
+      "PS"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "JPY",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Yen",
+    "numeric": "392",
+    "regions": [
+      "JP"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KES",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Kenyan Shilling",
+    "numeric": "404",
+    "regions": [
+      "KE"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KGS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Som",
+    "numeric": "417",
+    "regions": [
+      "KG"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KHR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Riel",
+    "numeric": "116",
+    "regions": [
+      "KH"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KMF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Comorian Franc",
+    "numeric": "174",
+    "regions": [
+      "KM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KPW",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "North Korean Won",
+    "numeric": "408",
+    "regions": [
+      "KP"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KRW",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Won",
+    "numeric": "410",
+    "regions": [
+      "KR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KWD",
+    "minorUnits": 3,
+    "minorUnitsFrom": "iso",
+    "name": "Kuwaiti Dinar",
+    "numeric": "414",
+    "regions": [
+      "KW"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KYD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Cayman Islands Dollar",
+    "numeric": "136",
+    "regions": [
+      "KY"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "KZT",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Tenge",
+    "numeric": "398",
+    "regions": [
+      "KZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "LAJ",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Pathet Lao Kip",
+    "numeric": "418",
+    "regions": [],
+    "withdrawn": "1979-12"
+  },
+  {
+    "code": "LAK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Lao Kip",
+    "numeric": "418",
+    "regions": [
+      "LA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "LBP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Lebanese Pound",
+    "numeric": "422",
+    "regions": [
+      "LB"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "LKR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Sri Lanka Rupee",
+    "numeric": "144",
+    "regions": [
+      "LK"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "LRD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Liberian Dollar",
+    "numeric": "430",
+    "regions": [
+      "LR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "LSL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Loti",
+    "numeric": "426",
+    "regions": [
+      "LS"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "LSM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Loti",
+    "numeric": "426",
+    "regions": [],
+    "withdrawn": "1985-05"
+  },
+  {
+    "code": "LTL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Lithuanian Litas",
+    "numeric": "440",
+    "regions": [],
+    "withdrawn": "2014-12"
+  },
+  {
+    "code": "LTT",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Talonas",
+    "numeric": "440",
+    "regions": [],
+    "withdrawn": "1993-07"
+  },
+  {
+    "code": "LUC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Luxembourg Convertible Franc",
+    "numeric": "989",
+    "regions": [],
+    "withdrawn": "1990-03"
+  },
+  {
+    "code": "LUF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Luxembourg Franc",
+    "numeric": "442",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "LUL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Luxembourg Financial Franc",
+    "numeric": "988",
+    "regions": [],
+    "withdrawn": "1990-03"
+  },
+  {
+    "code": "LVL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Latvian Lats",
+    "numeric": "428",
+    "regions": [],
+    "withdrawn": "2014-01"
+  },
+  {
+    "code": "LVR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Latvian Ruble",
+    "numeric": "428",
+    "regions": [],
+    "withdrawn": "1994-12"
+  },
+  {
+    "code": "LYD",
+    "minorUnits": 3,
+    "minorUnitsFrom": "iso",
+    "name": "Libyan Dinar",
+    "numeric": "434",
+    "regions": [
+      "LY"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MAD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Moroccan Dirham",
+    "numeric": "504",
+    "regions": [
+      "EH",
+      "MA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MDL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Moldovan Leu",
+    "numeric": "498",
+    "regions": [
+      "MD"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MGA",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Malagasy Ariary",
+    "numeric": "969",
+    "regions": [
+      "MG"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MGF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Malagasy Franc",
+    "numeric": "450",
+    "regions": [],
+    "withdrawn": "2004-12"
+  },
+  {
+    "code": "MKD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Denar",
+    "numeric": "807",
+    "regions": [
+      "MK"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MLF",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Mali Franc",
+    "numeric": "466",
+    "regions": [],
+    "withdrawn": "1984-11"
+  },
+  {
+    "code": "MMK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Kyat",
+    "numeric": "104",
+    "regions": [
+      "MM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MNT",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Tugrik",
+    "numeric": "496",
+    "regions": [
+      "MN"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MOP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Pataca",
+    "numeric": "446",
+    "regions": [
+      "MO"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MRO",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Ouguiya",
+    "numeric": "478",
+    "regions": [],
+    "withdrawn": "2017-12"
+  },
+  {
+    "code": "MRU",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Ouguiya",
+    "numeric": "929",
+    "regions": [
+      "MR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MTL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Maltese Lira",
+    "numeric": "470",
+    "regions": [],
+    "withdrawn": "2008-01"
+  },
+  {
+    "code": "MTP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Maltese Pound",
+    "numeric": "470",
+    "regions": [],
+    "withdrawn": "1983-06"
+  },
+  {
+    "code": "MUR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Mauritius Rupee",
+    "numeric": "480",
+    "regions": [
+      "MU"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MVQ",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Maldive Rupee",
+    "numeric": "462",
+    "regions": [],
+    "withdrawn": "1989-12"
+  },
+  {
+    "code": "MVR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Rufiyaa",
+    "numeric": "462",
+    "regions": [
+      "MV"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MWK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Malawi Kwacha",
+    "numeric": "454",
+    "regions": [
+      "MW"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MXN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Mexican Peso",
+    "numeric": "484",
+    "regions": [
+      "MX"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MXP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Mexican Peso",
+    "numeric": "484",
+    "regions": [],
+    "withdrawn": "1993-01"
+  },
+  {
+    "code": "MXV",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Mexican Unidad de Inversion (UDI)",
+    "numeric": "979",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "MYR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Malaysian Ringgit",
+    "numeric": "458",
+    "regions": [
+      "MY"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "MZE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Mozambique Escudo",
+    "numeric": "508",
+    "regions": [],
+    "withdrawn": "1981"
+  },
+  {
+    "code": "MZM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Mozambique Metical",
+    "numeric": "508",
+    "regions": [],
+    "withdrawn": "2006-06"
+  },
+  {
+    "code": "MZN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Mozambique Metical",
+    "numeric": "943",
+    "regions": [
+      "MZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "NAD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Namibia Dollar",
+    "numeric": "516",
+    "regions": [
+      "NA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "NGN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Naira",
+    "numeric": "566",
+    "regions": [
+      "NG"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "NIC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Cordoba",
+    "numeric": "558",
+    "regions": [],
+    "withdrawn": "1990-10"
+  },
+  {
+    "code": "NIO",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Cordoba Oro",
+    "numeric": "558",
+    "regions": [
+      "NI"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "NLG",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Netherlands Guilder",
+    "numeric": "528",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "NOK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Norwegian Krone",
+    "numeric": "578",
+    "regions": [
+      "BV",
+      "NO",
+      "SJ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "NPR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Nepalese Rupee",
+    "numeric": "524",
+    "regions": [
+      "NP"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "NZD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "New Zealand Dollar",
+    "numeric": "554",
+    "regions": [
+      "CK",
+      "NU",
+      "NZ",
+      "PN",
+      "TK"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "OMR",
+    "minorUnits": 3,
+    "minorUnitsFrom": "iso",
+    "name": "Rial Omani",
+    "numeric": "512",
+    "regions": [
+      "OM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "PAB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Balboa",
+    "numeric": "590",
+    "regions": [
+      "PA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "PEH",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Sol",
+    "numeric": "604",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "PEI",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Inti",
+    "numeric": "604",
+    "regions": [],
+    "withdrawn": "1991-07"
+  },
+  {
+    "code": "PEN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Sol",
+    "numeric": "604",
+    "regions": [
+      "PE"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "PES",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Sol",
+    "numeric": "604",
+    "regions": [],
+    "withdrawn": "1986-02"
+  },
+  {
+    "code": "PGK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Kina",
+    "numeric": "598",
+    "regions": [
+      "PG"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "PHP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Philippine Peso",
+    "numeric": "608",
+    "regions": [
+      "PH"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "PKR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Pakistan Rupee",
+    "numeric": "586",
+    "regions": [
+      "PK"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "PLN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Zloty",
+    "numeric": "985",
+    "regions": [
+      "PL"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "PLZ",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Zloty",
+    "numeric": "616",
+    "regions": [],
+    "withdrawn": "1997-01"
+  },
+  {
+    "code": "PTE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Portuguese Escudo",
+    "numeric": "620",
+    "regions": [],
+    "withdrawn": "2002-03"
+  },
+  {
+    "code": "PYG",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Guarani",
+    "numeric": "600",
+    "regions": [
+      "PY"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "QAR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Qatari Rial",
+    "numeric": "634",
+    "regions": [
+      "QA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "RHD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Rhodesian Dollar",
+    "numeric": "716",
+    "regions": [],
+    "withdrawn": "1981"
+  },
+  {
+    "code": "ROK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Leu A/52",
+    "numeric": "642",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "ROL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Old Leu",
+    "numeric": "642",
+    "regions": [],
+    "withdrawn": "2005-06"
+  },
+  {
+    "code": "RON",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Romanian Leu",
+    "numeric": "946",
+    "regions": [
+      "RO"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "RSD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Serbian Dinar",
+    "numeric": "941",
+    "regions": [
+      "RS"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "RUB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Russian Ruble",
+    "numeric": "643",
+    "regions": [
+      "RU"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "RUR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Russian Ruble",
+    "numeric": "810",
+    "regions": [],
+    "withdrawn": "2004-01"
+  },
+  {
+    "code": "RWF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Rwanda Franc",
+    "numeric": "646",
+    "regions": [
+      "RW"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SAR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Saudi Riyal",
+    "numeric": "682",
+    "regions": [
+      "SA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SBD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Solomon Islands Dollar",
+    "numeric": "090",
+    "regions": [
+      "SB"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SCR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Seychelles Rupee",
+    "numeric": "690",
+    "regions": [
+      "SC"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SDD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Sudanese Dinar",
+    "numeric": "736",
+    "regions": [],
+    "withdrawn": "2007-07"
+  },
+  {
+    "code": "SDG",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Sudanese Pound",
+    "numeric": "938",
+    "regions": [
+      "SD"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SDP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Sudanese Pound",
+    "numeric": "736",
+    "regions": [],
+    "withdrawn": "1998-06"
+  },
+  {
+    "code": "SEK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Swedish Krona",
+    "numeric": "752",
+    "regions": [
+      "SE"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SGD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Singapore Dollar",
+    "numeric": "702",
+    "regions": [
+      "SG"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SHP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Saint Helena Pound",
+    "numeric": "654",
+    "regions": [
+      "AC",
+      "SH"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SIT",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Tolar",
+    "numeric": "705",
+    "regions": [],
+    "withdrawn": "2007-01"
+  },
+  {
+    "code": "SKK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Slovak Koruna",
+    "numeric": "703",
+    "regions": [],
+    "withdrawn": "2009-01"
+  },
+  {
+    "code": "SLE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Leone",
+    "numeric": "925",
+    "regions": [
+      "SL"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SLL",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Leone",
+    "numeric": "694",
+    "regions": [],
+    "withdrawn": "2023-12"
+  },
+  {
+    "code": "SOS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Somali Shilling",
+    "numeric": "706",
+    "regions": [
+      "SO"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SRD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Surinam Dollar",
+    "numeric": "968",
+    "regions": [
+      "SR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SRG",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Surinam Guilder",
+    "numeric": "740",
+    "regions": [],
+    "withdrawn": "2003-12"
+  },
+  {
+    "code": "SSP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "South Sudanese Pound",
+    "numeric": "728",
+    "regions": [
+      "SS"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "STD",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Dobra",
+    "numeric": "678",
+    "regions": [],
+    "withdrawn": "2017-12"
+  },
+  {
+    "code": "STN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Dobra",
+    "numeric": "930",
+    "regions": [
+      "ST"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SUR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Rouble",
+    "numeric": "810",
+    "regions": [],
+    "withdrawn": "1990-12"
+  },
+  {
+    "code": "SVC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "El Salvador Colon",
+    "numeric": "222",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "SYP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Syrian Pound",
+    "numeric": "760",
+    "regions": [
+      "SY"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "SZL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Lilangeni",
+    "numeric": "748",
+    "regions": [
+      "SZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "THB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Baht",
+    "numeric": "764",
+    "regions": [
+      "TH"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "TJR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Tajik Ruble",
+    "numeric": "762",
+    "regions": [],
+    "withdrawn": "2001-04"
+  },
+  {
+    "code": "TJS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Somoni",
+    "numeric": "972",
+    "regions": [
+      "TJ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "TMM",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Turkmenistan Manat",
+    "numeric": "795",
+    "regions": [],
+    "withdrawn": "2009-01"
+  },
+  {
+    "code": "TMT",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Turkmenistan New Manat",
+    "numeric": "934",
+    "regions": [
+      "TM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "TND",
+    "minorUnits": 3,
+    "minorUnitsFrom": "iso",
+    "name": "Tunisian Dinar",
+    "numeric": "788",
+    "regions": [
+      "TN"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "TOP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Pa’anga",
+    "numeric": "776",
+    "regions": [
+      "TO"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "TPE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Timor Escudo",
+    "numeric": "626",
+    "regions": [],
+    "withdrawn": "2002-11"
+  },
+  {
+    "code": "TRL",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Old Turkish Lira",
+    "numeric": "792",
+    "regions": [],
+    "withdrawn": "2005-12"
+  },
+  {
+    "code": "TRY",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Turkish Lira",
+    "numeric": "949",
+    "regions": [
+      "TR"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "TTD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Trinidad and Tobago Dollar",
+    "numeric": "780",
+    "regions": [
+      "TT"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "TWD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "New Taiwan Dollar",
+    "numeric": "901",
+    "regions": [
+      "TW"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "TZS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Tanzanian Shilling",
+    "numeric": "834",
+    "regions": [
+      "TZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "UAH",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Hryvnia",
+    "numeric": "980",
+    "regions": [
+      "UA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "UAK",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Karbovanet",
+    "numeric": "804",
+    "regions": [],
+    "withdrawn": "1996-09"
+  },
+  {
+    "code": "UGS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Uganda Shilling",
+    "numeric": "800",
+    "regions": [],
+    "withdrawn": "1987-05"
+  },
+  {
+    "code": "UGW",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Old Shilling",
+    "numeric": "800",
+    "regions": [],
+    "withdrawn": "1990"
+  },
+  {
+    "code": "UGX",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Uganda Shilling",
+    "numeric": "800",
+    "regions": [
+      "UG"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "USD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "US Dollar",
+    "numeric": "840",
+    "regions": [
+      "AS",
+      "BQ",
+      "DG",
+      "EC",
+      "FM",
+      "GU",
+      "HT",
+      "IO",
+      "MH",
+      "MP",
+      "PA",
+      "PR",
+      "PW",
+      "SV",
+      "TC",
+      "TL",
+      "UM",
+      "US",
+      "VG",
+      "VI",
+      "ZW"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "USN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "US Dollar (Next day)",
+    "numeric": "997",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "USS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "US Dollar (Same day)",
+    "numeric": "998",
+    "regions": [],
+    "withdrawn": "2014-03"
+  },
+  {
+    "code": "UYI",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Uruguay Peso en Unidades Indexadas (UI)",
+    "numeric": "940",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "UYN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Old Uruguay Peso",
+    "numeric": "858",
+    "regions": [],
+    "withdrawn": "1989-12"
+  },
+  {
+    "code": "UYP",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Uruguayan Peso",
+    "numeric": "858",
+    "regions": [],
+    "withdrawn": "1993-03"
+  },
+  {
+    "code": "UYU",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Peso Uruguayo",
+    "numeric": "858",
+    "regions": [
+      "UY"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "UYW",
+    "minorUnits": 4,
+    "minorUnitsFrom": "iso",
+    "name": "Unidad Previsional",
+    "numeric": "927",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "UZS",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Uzbekistan Sum",
+    "numeric": "860",
+    "regions": [
+      "UZ"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "VEB",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Bolivar",
+    "numeric": "862",
+    "regions": [],
+    "withdrawn": "2008-01"
+  },
+  {
+    "code": "VED",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Bolívar Soberano",
+    "numeric": "926",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "VEF",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Bolívar",
+    "numeric": "937",
+    "regions": [],
+    "withdrawn": "2018-08"
+  },
+  {
+    "code": "VES",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Bolívar Soberano",
+    "numeric": "928",
+    "regions": [
+      "VE"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "VNC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Old Dong",
+    "numeric": "704",
+    "regions": [],
+    "withdrawn": "1989-19"
+  },
+  {
+    "code": "VND",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Dong",
+    "numeric": "704",
+    "regions": [
+      "VN"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "VUV",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "Vatu",
+    "numeric": "548",
+    "regions": [
+      "VU"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "WST",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Tala",
+    "numeric": "882",
+    "regions": [
+      "WS"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "XAD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Arab Accounting Dinar",
+    "numeric": "396",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XAF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "CFA Franc BEAC",
+    "numeric": "950",
+    "regions": [
+      "CF",
+      "CG",
+      "CM",
+      "GA",
+      "GQ",
+      "TD"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "XAG",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Silver",
+    "numeric": "961",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XAU",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Gold",
+    "numeric": "959",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XBA",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Bond Markets Unit European Composite Unit (EURCO)",
+    "numeric": "955",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XBB",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Bond Markets Unit European Monetary Unit (E.M.U.-6)",
+    "numeric": "956",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XBC",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Bond Markets Unit European Unit of Account 9 (E.U.A.-9)",
+    "numeric": "957",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XBD",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Bond Markets Unit European Unit of Account 17 (E.U.A.-17)",
+    "numeric": "958",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XCD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "East Caribbean Dollar",
+    "numeric": "951",
+    "regions": [
+      "AG",
+      "AI",
+      "DM",
+      "GD",
+      "KN",
+      "LC",
+      "MS",
+      "VC"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "XCG",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Caribbean Guilder",
+    "numeric": "532",
+    "regions": [
+      "CW",
+      "SX"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "XDR",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "SDR (Special Drawing Right)",
+    "numeric": "960",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XEU",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "European Currency Unit (E.C.U)",
+    "numeric": "954",
+    "regions": [],
+    "withdrawn": "1999-01"
+  },
+  {
+    "code": "XFO",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Gold-Franc",
+    "numeric": null,
+    "regions": [],
+    "withdrawn": "2006-10"
+  },
+  {
+    "code": "XFU",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "UIC-Franc",
+    "numeric": null,
+    "regions": [],
+    "withdrawn": "2013-11"
+  },
+  {
+    "code": "XOF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "CFA Franc BCEAO",
+    "numeric": "952",
+    "regions": [
+      "BF",
+      "BJ",
+      "CI",
+      "GW",
+      "ML",
+      "NE",
+      "SN",
+      "TG"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "XPD",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Palladium",
+    "numeric": "964",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XPF",
+    "minorUnits": 0,
+    "minorUnitsFrom": "iso",
+    "name": "CFP Franc",
+    "numeric": "953",
+    "regions": [
+      "NC",
+      "PF",
+      "WF"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "XPT",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Platinum",
+    "numeric": "962",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XRE",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "RINET Funds Code",
+    "numeric": null,
+    "regions": [],
+    "withdrawn": "1999-11"
+  },
+  {
+    "code": "XSU",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Sucre",
+    "numeric": "994",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XTS",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "Codes specifically reserved for testing purposes",
+    "numeric": "963",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XUA",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "ADB Unit of Account",
+    "numeric": "965",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "XXX",
+    "minorUnits": null,
+    "minorUnitsFrom": "iso",
+    "name": "The codes assigned for transactions where no currency is involved",
+    "numeric": "999",
+    "regions": [],
+    "withdrawn": null
+  },
+  {
+    "code": "YDD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Yemeni Dinar",
+    "numeric": "720",
+    "regions": [],
+    "withdrawn": "1991-09"
+  },
+  {
+    "code": "YER",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Yemeni Rial",
+    "numeric": "886",
+    "regions": [
+      "YE"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "YUD",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "New Yugoslavian Dinar",
+    "numeric": "890",
+    "regions": [],
+    "withdrawn": "1990-01"
+  },
+  {
+    "code": "YUM",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "New Dinar",
+    "numeric": "891",
+    "regions": [],
+    "withdrawn": "2003-07"
+  },
+  {
+    "code": "YUN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Yugoslavian Dinar",
+    "numeric": "890",
+    "regions": [],
+    "withdrawn": "1995-11"
+  },
+  {
+    "code": "ZAL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Financial Rand",
+    "numeric": "991",
+    "regions": [],
+    "withdrawn": "1995-03"
+  },
+  {
+    "code": "ZAR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Rand",
+    "numeric": "710",
+    "regions": [
+      "LS",
+      "NA",
+      "ZA"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ZMK",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Zambian Kwacha",
+    "numeric": "894",
+    "regions": [],
+    "withdrawn": "2012-12"
+  },
+  {
+    "code": "ZMW",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Zambian Kwacha",
+    "numeric": "967",
+    "regions": [
+      "ZM"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ZRN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "New Zaire",
+    "numeric": "180",
+    "regions": [],
+    "withdrawn": "1999-06"
+  },
+  {
+    "code": "ZRZ",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Zaire",
+    "numeric": "180",
+    "regions": [],
+    "withdrawn": "1994-02"
+  },
+  {
+    "code": "ZWC",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Rhodesian Dollar",
+    "numeric": "716",
+    "regions": [],
+    "withdrawn": "1989-12"
+  },
+  {
+    "code": "ZWD",
+    "minorUnits": 0,
+    "minorUnitsFrom": "cldr",
+    "name": "Zimbabwe Dollar",
+    "numeric": "716",
+    "regions": [],
+    "withdrawn": "2008-08"
+  },
+  {
+    "code": "ZWG",
+    "minorUnits": 2,
+    "minorUnitsFrom": "iso",
+    "name": "Zimbabwe Gold",
+    "numeric": "924",
+    "regions": [
+      "ZW"
+    ],
+    "withdrawn": null
+  },
+  {
+    "code": "ZWL",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Zimbabwe Dollar",
+    "numeric": "932",
+    "regions": [],
+    "withdrawn": "2024-09"
+  },
+  {
+    "code": "ZWN",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Zimbabwe Dollar (new)",
+    "numeric": "942",
+    "regions": [],
+    "withdrawn": "2006-09"
+  },
+  {
+    "code": "ZWR",
+    "minorUnits": 2,
+    "minorUnitsFrom": "cldr",
+    "name": "Zimbabwe Dollar",
+    "numeric": "935",
+    "regions": [],
+    "withdrawn": "2009-06"
+  }
+]

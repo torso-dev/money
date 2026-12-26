@@ -1,0 +1,25 @@
+[package]
+name = "torso-money-ffi"
+version = "0.2.0"
+description = "UniFFI bindings for torso-money, for WebAssembly and React Native"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+publish.workspace = true
+
+[lib]
+# `cdylib` is what uniffi-bindgen-react-native loads: a .so/.dylib for jsi2, a .wasm for wasm2.
+crate-type = ["lib", "cdylib"]
+
+[dependencies]
+thiserror.workspace = true
+torso-money.workspace = true
+uniffi.workspace = true
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+uniffi-runtime-wasm.workspace = true
+# wasm32 is single-threaded: without this UniFFI demands Send + Sync of every object.
+uniffi_core = { workspace = true, features = ["wasm-unstable-single-threaded"] }
+
+[lints]
+workspace = true

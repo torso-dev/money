@@ -1,0 +1,42 @@
+[
+  {
+    "cause": "Text that should be a decimal isn't one: separators, spaces, NaN, hex, or more than 28 places.",
+    "code": "parse",
+    "fix": "Pass plain decimal text: digits, one optional '.', an optional sign or exponent; no spaces, separators or floats."
+  },
+  {
+    "cause": "No ISO 4217 currency, current or historic, has the code.",
+    "code": "unknown_currency",
+    "fix": "Use an ISO 4217 code in upper case (EUR), or a numeric code; `currencies` lists them."
+  },
+  {
+    "cause": "An operation that needs one currency got amounts in two.",
+    "code": "currency_mismatch",
+    "fix": "Convert one amount first (fx), or keep the amounts apart: Money never mixes currencies."
+  },
+  {
+    "cause": "The result exceeds about ±7.9 × 10^28, the largest decimal held.",
+    "code": "overflow",
+    "fix": "Keep amounts within about ±7.9 × 10^28, or work in larger units."
+  },
+  {
+    "cause": "The result needs more than 28 decimal places, or isn't a whole number of minor units where one is needed.",
+    "code": "precision",
+    "fix": "Round explicitly (round, mulDiv or div with a rounding rule) before the result needs more than 28 places."
+  },
+  {
+    "cause": "A divisor, a sum of ratios or weights, or a rate is zero.",
+    "code": "division_by_zero",
+    "fix": "Check the divisor, ratio sum or rate before dividing."
+  },
+  {
+    "cause": "Rounding to the minor unit of a currency without one (XAU, XDR, XTS, XXX).",
+    "code": "no_minor_unit",
+    "fix": "Give decimal places or an increment explicitly: this currency (XAU, XDR, XTS, XXX) has no minor unit."
+  },
+  {
+    "cause": "An argument is out of range or malformed: the message names it.",
+    "code": "invalid_argument",
+    "fix": "Read the message: it names the argument and its allowed range."
+  }
+]

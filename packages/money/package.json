@@ -1,0 +1,102 @@
+{
+  "name": "@torso/money",
+  "version": "0.2.0",
+  "description": "Exact money maths in the browser, Node.js, Cloudflare Workers and React Native",
+  "keywords": [
+    "accounting",
+    "bigdecimal",
+    "cash-rounding",
+    "currency",
+    "currency-conversion",
+    "decimal",
+    "iso-4217",
+    "money",
+    "react-native",
+    "rounding",
+    "rust",
+    "tax",
+    "vat",
+    "wasm",
+    "webassembly"
+  ],
+  "homepage": "https://github.com/torso-dev/money#readme",
+  "bugs": {
+    "url": "https://github.com/torso-dev/money/issues"
+  },
+  "license": "MIT",
+  "author": "Rhimic Ltd.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/torso-dev/money.git",
+    "directory": "packages/money"
+  },
+  "files": [
+    "dist",
+    "src",
+    "android/build.gradle",
+    "android/src/main",
+    "ios/*.xcframework/**",
+    "*.podspec",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "./dist/index.js",
+    "./dist/index.workerd.js",
+    "./dist/ffi.js",
+    "./dist/generated/**",
+    "./src/index.ts",
+    "./src/ffi.ts",
+    "./src/ffi.native.ts",
+    "./src/ffi.workerd.ts",
+    "./src/generated/**"
+  ],
+  "exports": {
+    ".": {
+      "react-native": "./src/index.ts",
+      "types": "./dist/index.d.ts",
+      "workerd": "./dist/index.workerd.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "node scripts/build.ts && tsdown",
+    "bindings": "node scripts/build.ts",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "lint": "oxlint --deny-warnings",
+    "typecheck": "tsc -p . && tsc -p test",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@ubjs/core": "0.31.0-8",
+    "@ubjs/wasm": "0.31.0-8"
+  },
+  "devDependencies": {
+    "@torso/oxfmt-config": "^0.1.0",
+    "@torso/oxlint-config": "^0.1.0",
+    "@torso/tsconfig": "^0.1.0",
+    "@types/node": "26.6.5",
+    "@ubjs/react-native": "0.31.0-8",
+    "oxfmt": "0.78.0",
+    "oxlint": "1.93.0",
+    "tsdown": "0.23.2",
+    "typescript": "7.0.2",
+    "uniffi-bindgen-react-native": "0.31.0-8",
+    "vite": "8.3.8",
+    "vitest": "5.1.0",
+    "wrangler": "4.155.0"
+  },
+  "peerDependencies": {
+    "@ubjs/react-native": "0.31.0-8"
+  },
+  "peerDependenciesMeta": {
+    "@ubjs/react-native": {
+      "optional": true
+    }
+  }
+}

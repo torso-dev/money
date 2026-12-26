@@ -1,0 +1,14 @@
+[package]
+name = "torso-cli-support"
+version = "0.1.0"
+description = "What Torso's command lines share: their colours and the Examples section of their help"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+publish.workspace = true
+
+[dependencies]
+clap.workspace = true
+
+[lints]
+workspace = true

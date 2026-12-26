@@ -1,0 +1,58 @@
+name: Fuzz
+
+# Random text through the parser and the arithmetic (crates/money/fuzz): five minutes on each pull request and
+# release, an hour a week. It's apart from CI so that a new finding doesn't hold up a release.
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+concurrency:
+  group: fuzz-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
+
+permissions: {}
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  fuzz:
+    name: Fuzz
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+        with:
+          tool: cargo-fuzz@0.13.2
+
+      # rustup installs nightly from the directory's rust-toolchain.toml. The target is because
+      # cargo-fuzz's prebuilt binary is a musl one, and would build for musl, which has no sanitizers.
+      - name: Fuzz
+        working-directory: crates/money/fuzz
+        env:
+          FUZZ_SECONDS: ${{ github.event_name == 'schedule' && '3600' || '300' }}
+        run: |
+          rustup toolchain install
+          mkdir -p corpus/parse
+          cargo fuzz run --target x86_64-unknown-linux-gnu -O -a \
+            parse corpus/parse seeds/parse -- \
+            -max_len=300 -timeout=10 -max_total_time="$FUZZ_SECONDS"
+
+      - name: Keep the finding
+        if: failure()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: finding
+          path: crates/money/fuzz/artifacts
+          if-no-files-found: ignore
+          retention-days: 30

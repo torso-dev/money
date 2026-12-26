@@ -1,0 +1,6 @@
+{
+  "name": "money-test",
+  "main": "worker.ts",
+  // Old enough that the Worker can't compile WebAssembly even while it starts.
+  "compatibility_date": "2024-01-01",
+}

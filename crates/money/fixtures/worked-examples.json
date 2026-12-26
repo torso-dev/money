@@ -1,0 +1,578 @@
+{
+  "$comment": "Worked examples under real-world rules, each with the rule it follows. tests/fixtures.rs checks every one. The figures were worked by hand (and with Python's decimal module) from the cited rules, not taken from torso-money's output. Where a source publishes its own table (cash rounding), the cases are that table.",
+  "tax": [
+    {
+      "name": "Per-line vs per-rate rounding: three 0.33 lines at German 19 % VAT",
+      "source": "EN 16931-1:2017 BR-CO-17 (VAT category tax amount = taxable amount × rate, rounded to 2 decimals) and Directive 2006/112/EC art. 226(10) (VAT payable per rate); the per-line figure is what a receipt that rounds each line shows",
+      "rates": [
+        {
+          "id": "de-std",
+          "percent": "19"
+        }
+      ],
+      "lines": [
+        {
+          "amount": "0.33",
+          "rates": ["de-std"]
+        },
+        {
+          "amount": "0.33",
+          "rates": ["de-std"]
+        },
+        {
+          "amount": "0.33",
+          "rates": ["de-std"]
+        }
+      ],
+      "currency": "EUR",
+      "expect": {
+        "line": {
+          "net": "0.99",
+          "tax": "0.18",
+          "gross": "1.17",
+          "rates": {
+            "de-std": "0.18"
+          }
+        },
+        "group": {
+          "net": "0.99",
+          "tax": "0.19",
+          "gross": "1.18",
+          "rates": {
+            "de-std": "0.19"
+          }
+        },
+        "total": {
+          "net": "0.99",
+          "tax": "0.19",
+          "gross": "1.18",
+          "rates": {
+            "de-std": "0.19"
+          }
+        }
+      }
+    },
+    {
+      "name": "Two German rates (19 % and 7 %): the reduced-rate group rounds differently from its lines",
+      "source": "EN 16931-1:2017 BR-CO-17 and BG-23 (one VAT breakdown per category and rate)",
+      "rates": [
+        {
+          "id": "de-std",
+          "percent": "19"
+        },
+        {
+          "id": "de-red",
+          "percent": "7"
+        }
+      ],
+      "lines": [
+        {
+          "amount": "10.00",
+          "rates": ["de-std"]
+        },
+        {
+          "amount": "0.25",
+          "rates": ["de-red"]
+        },
+        {
+          "amount": "0.25",
+          "rates": ["de-red"]
+        },
+        {
+          "amount": "0.25",
+          "rates": ["de-red"]
+        }
+      ],
+      "currency": "EUR",
+      "expect": {
+        "line": {
+          "net": "10.75",
+          "tax": "1.96",
+          "gross": "12.71",
+          "rates": {
+            "de-std": "1.90",
+            "de-red": "0.06"
+          }
+        },
+        "group": {
+          "net": "10.75",
+          "tax": "1.95",
+          "gross": "12.70",
+          "rates": {
+            "de-std": "1.90",
+            "de-red": "0.05"
+          }
+        }
+      }
+    },
+    {
+      "name": "Rounding the whole document once differs from rounding per rate",
+      "source": "Total-level rounding (one rounding of the summed tax, as US sales-tax receipts do); per-rate figures per EN 16931 BR-CO-17",
+      "rates": [
+        {
+          "id": "de-std",
+          "percent": "19"
+        },
+        {
+          "id": "de-red",
+          "percent": "7"
+        }
+      ],
+      "lines": [
+        {
+          "amount": "0.12",
+          "rates": ["de-std"]
+        },
+        {
+          "amount": "0.06",
+          "rates": ["de-red"]
+        }
+      ],
+      "currency": "EUR",
+      "expect": {
+        "group": {
+          "net": "0.18",
+          "tax": "0.02",
+          "gross": "0.20",
+          "rates": {
+            "de-std": "0.02",
+            "de-red": "0.00"
+          }
+        },
+        "total": {
+          "net": "0.18",
+          "tax": "0.03",
+          "gross": "0.21",
+          "rates": {
+            "de-std": "0.03",
+            "de-red": "0.00"
+          }
+        }
+      }
+    },
+    {
+      "name": "VAT taken out of a gross shelf price (Austria, 20 %): an exact tie",
+      "source": "Directive 2006/112/EC art. 73 (the taxable amount excludes the VAT itself): VAT = 9.99 × 20/120 = 1.665 exactly; half-up gives 1.67, half-even 1.66",
+      "rates": [
+        {
+          "id": "at-std",
+          "percent": "20"
+        }
+      ],
+      "lines": [
+        {
+          "amount": "9.99",
+          "rates": ["at-std"]
+        }
+      ],
+      "currency": "EUR",
+      "prices": "inclusive",
+      "expect": {
+        "line": {
+          "net": "8.32",
+          "tax": "1.67",
+          "gross": "9.99",
+          "rates": {
+            "at-std": "1.67"
+          }
+        },
+        "line/halfEven": {
+          "net": "8.33",
+          "tax": "1.66",
+          "gross": "9.99",
+          "rates": {
+            "at-std": "1.66"
+          }
+        }
+      }
+    },
+    {
+      "name": "Gross prices per line vs per rate: three 0.99 items at 19 %",
+      "source": "Directive 2006/112/EC art. 73 and EN 16931 BR-CO-17: per line 0.99 × 19/119 = 0.158 → 0.16 each; per rate 2.97 × 19/119 = 0.474 → 0.47",
+      "rates": [
+        {
+          "id": "de-std",
+          "percent": "19"
+        }
+      ],
+      "lines": [
+        {
+          "amount": "0.99",
+          "rates": ["de-std"]
+        },
+        {
+          "amount": "0.99",
+          "rates": ["de-std"]
+        },
+        {
+          "amount": "0.99",
+          "rates": ["de-std"]
+        }
+      ],
+      "currency": "EUR",
+      "prices": "inclusive",
+      "expect": {
+        "line": {
+          "net": "2.49",
+          "tax": "0.48",
+          "gross": "2.97",
+          "rates": {
+            "de-std": "0.48"
+          }
+        },
+        "group": {
+          "net": "2.50",
+          "tax": "0.47",
+          "gross": "2.97",
+          "rates": {
+            "de-std": "0.47"
+          }
+        }
+      }
+    },
+    {
+      "name": "Compound tax: Quebec QST charged on price plus GST (before 2013)",
+      "source": "Revenu Québec: until 2012-12-31 the QST (9.5 % in 2012) was calculated on the selling price including the 5 % GST; 100 + 5.00 GST, QST 9.5 % × 105.00 = 9.975 → 9.98",
+      "rates": [
+        {
+          "id": "gst",
+          "percent": "5"
+        },
+        {
+          "id": "qst-2012",
+          "percent": "9.5",
+          "compound": true
+        }
+      ],
+      "lines": [
+        {
+          "amount": "100.00",
+          "rates": ["gst", "qst-2012"]
+        }
+      ],
+      "currency": "CAD",
+      "expect": {
+        "line": {
+          "net": "100.00",
+          "tax": "14.98",
+          "gross": "114.98",
+          "rates": {
+            "gst": "5.00",
+            "qst-2012": "9.98"
+          }
+        }
+      }
+    },
+    {
+      "name": "Two simple taxes on one line: British Columbia GST 5 % and PST 7 %",
+      "source": "Canada Revenue Agency (GST 5 %) and BC Ministry of Finance (PST 7 %), both on the selling price: 19.99 → GST 0.9995 → 1.00, PST 1.3993 → 1.40",
+      "rates": [
+        {
+          "id": "gst",
+          "percent": "5"
+        },
+        {
+          "id": "bc-pst",
+          "percent": "7"
+        }
+      ],
+      "lines": [
+        {
+          "amount": "19.99",
+          "rates": ["gst", "bc-pst"]
+        }
+      ],
+      "currency": "CAD",
+      "expect": {
+        "line": {
+          "net": "19.99",
+          "tax": "2.40",
+          "gross": "22.39",
+          "rates": {
+            "gst": "1.00",
+            "bc-pst": "1.40"
+          }
+        }
+      }
+    }
+  ],
+  "netForGross": [
+    {
+      "name": "No net price in cents gives a gross of 9.99 at 20 %",
+      "source": "8.32 + 1.66 (1.664) = 9.98 and 8.33 + 1.67 (1.666) = 10.00, half-up",
+      "gross": "9.99",
+      "currency": "GBP",
+      "rates": [
+        {
+          "id": "uk-std",
+          "percent": "20"
+        }
+      ],
+      "expect": null
+    },
+    {
+      "name": "8.33 net gives exactly 10.00 gross at 20 %",
+      "source": "8.33 × 0.20 = 1.666 → 1.67",
+      "gross": "10.00",
+      "currency": "GBP",
+      "rates": [
+        {
+          "id": "uk-std",
+          "percent": "20"
+        }
+      ],
+      "expect": "8.33"
+    }
+  ],
+  "cash": [
+    {
+      "name": "Canada after the penny",
+      "source": "Government of Canada, Economic Action Plan 2012: to the nearest 5 cents",
+      "currency": "CAD",
+      "region": "CA",
+      "cases": [
+        ["1.01", "1.00"],
+        ["1.02", "1.00"],
+        ["1.03", "1.05"],
+        ["1.04", "1.05"],
+        ["1.05", "1.05"],
+        ["1.06", "1.05"],
+        ["1.07", "1.05"],
+        ["1.08", "1.10"],
+        ["1.09", "1.10"],
+        ["-1.03", "-1.05"]
+      ]
+    },
+    {
+      "name": "Australia: 5 cents since 1992",
+      "source": "Royal Australian Mint: to the nearest 5 cents",
+      "currency": "AUD",
+      "region": "AU",
+      "cases": [
+        ["4.01", "4.00"],
+        ["4.02", "4.00"],
+        ["4.03", "4.05"],
+        ["4.04", "4.05"],
+        ["4.06", "4.05"],
+        ["4.07", "4.05"],
+        ["4.08", "4.10"],
+        ["4.09", "4.10"]
+      ]
+    },
+    {
+      "name": "Switzerland: 5 Rappen",
+      "source": "Swiss National Bank; CLDR 49 CHF _cashRounding 5",
+      "currency": "CHF",
+      "region": "CH",
+      "cases": [
+        ["3.42", "3.40"],
+        ["3.43", "3.45"],
+        ["3.47", "3.45"],
+        ["3.48", "3.50"],
+        ["3.50", "3.50"]
+      ]
+    },
+    {
+      "name": "Denmark: 50 øre",
+      "source": "Danish Executive Order 928 of 2008: the nearest 50 øre. It doesn't say how exactly 25 øre rounds, so 10.25 and 10.75 follow this table's half-up",
+      "currency": "DKK",
+      "region": "DK",
+      "cases": [
+        ["10.24", "10.00"],
+        ["10.25", "10.50"],
+        ["10.74", "10.50"],
+        ["10.75", "11.00"]
+      ]
+    },
+    {
+      "name": "Sweden: whole kronor",
+      "source": "Swedish Act 1970:1029: 1-49 öre down, 50-99 öre up",
+      "currency": "SEK",
+      "region": "SE",
+      "cases": [
+        ["10.49", "10.00"],
+        ["10.50", "11.00"],
+        ["10.99", "11.00"]
+      ]
+    },
+    {
+      "name": "Norway: whole kroner",
+      "source": "Norges Bank regulation of 2011: 1-49 øre down, 50-99 øre up",
+      "currency": "NOK",
+      "region": "NO",
+      "cases": [
+        ["99.49", "99.00"],
+        ["99.50", "100.00"]
+      ]
+    },
+    {
+      "name": "New Zealand: 10 cents since 2006, 5 cents down",
+      "source": "Reserve Bank of New Zealand: no 5-cent coin since 2006. How 5 cents rounds is up to the shop; the Retailers Association recommended down",
+      "currency": "NZD",
+      "region": "NZ",
+      "cases": [
+        ["2.04", "2.00"],
+        ["2.05", "2.00"],
+        ["2.06", "2.10"],
+        ["2.15", "2.10"]
+      ]
+    },
+    {
+      "name": "Hungary: 5 forint",
+      "source": "Hungarian Act III of 2008: to the nearest 5 forint, 2.50 and 7.50 up. ISO 4217 gives HUF 2 minor-unit digits, so amounts read with 2 places",
+      "currency": "HUF",
+      "region": "HU",
+      "cases": [
+        ["101", "100.00"],
+        ["102", "100.00"],
+        ["103", "105.00"],
+        ["107", "105.00"],
+        ["108", "110.00"],
+        ["102.49", "100.00"],
+        ["102.50", "105.00"]
+      ]
+    },
+    {
+      "name": "Finland: 5 cents, but not 1 or 2 cents",
+      "source": "Finnish Act 890/2000, section 1: to the nearest 5 cents, but 1 and 2 cents aren't rounded",
+      "currency": "EUR",
+      "region": "FI",
+      "cases": [
+        ["1.02", "1.00"],
+        ["1.03", "1.05"],
+        ["1.08", "1.10"],
+        ["0.01", "0.01"],
+        ["0.02", "0.02"],
+        ["0.03", "0.05"],
+        ["-0.02", "-0.02"]
+      ]
+    },
+    {
+      "name": "Germany: euro cash isn't rounded",
+      "source": "No German cash rounding rule; the 1- and 2-cent coins are legal tender",
+      "currency": "EUR",
+      "region": "DE",
+      "cases": [
+        ["1.02", "1.02"],
+        ["1.03", "1.03"]
+      ]
+    },
+    {
+      "name": "Slovakia: 5 cents, and never nothing",
+      "source": "Slovak Prices Act 18/1996, section 3(4): to the nearest 5 cents, but 1 and 2 cents round up to 5",
+      "currency": "EUR",
+      "region": "SK",
+      "cases": [
+        ["0.01", "0.05"],
+        ["0.02", "0.05"],
+        ["-0.01", "-0.05"],
+        ["0.00", "0.00"],
+        ["1.02", "1.00"],
+        ["1.03", "1.05"]
+      ]
+    },
+    {
+      "name": "Estonia: 5 cents, but not 1 or 2 cents",
+      "source": "Eesti Pank: to the nearest 5 cents, but 1 and 2 cents aren't rounded",
+      "currency": "EUR",
+      "region": "EE",
+      "cases": [
+        ["0.02", "0.02"],
+        ["0.03", "0.05"],
+        ["1.02", "1.00"]
+      ]
+    },
+    {
+      "name": "Lithuania: 5 cents, but not totals under 5 cents",
+      "source": "Lietuvos bankas: to the nearest 5 cents, but totals under 5 cents aren't rounded",
+      "currency": "EUR",
+      "region": "LT",
+      "cases": [
+        ["0.02", "0.02"],
+        ["0.04", "0.04"],
+        ["0.05", "0.05"],
+        ["0.06", "0.05"],
+        ["1.03", "1.05"]
+      ]
+    },
+    {
+      "name": "Belgium: 5 cents, for totals above 5 cents",
+      "source": "FPS Economy, Belgium: totals above 5 cents round to the nearest 5 cents",
+      "currency": "EUR",
+      "region": "BE",
+      "cases": [
+        ["0.04", "0.04"],
+        ["0.05", "0.05"],
+        ["0.08", "0.10"]
+      ]
+    },
+    {
+      "name": "Israel: 10 agorot",
+      "source": "Bank of Israel: 1-4 agorot down, 5-9 up",
+      "currency": "ILS",
+      "region": "IL",
+      "cases": [
+        ["1.04", "1.00"],
+        ["1.05", "1.10"],
+        ["1.14", "1.10"]
+      ]
+    }
+  ],
+  "allocation": [
+    {
+      "name": "A 100.00 bill split three ways",
+      "source": "Largest remainder: 33.333… each; one cent left, to the first",
+      "amount": "100.00",
+      "currency": "EUR",
+      "ratios": ["1", "1", "1"],
+      "expect": ["33.34", "33.33", "33.33"]
+    },
+    {
+      "name": "The refund mirrors the sale",
+      "source": "allocate(−x) = −allocate(x)",
+      "amount": "-100.00",
+      "currency": "EUR",
+      "ratios": ["1", "1", "1"],
+      "expect": ["-33.34", "-33.33", "-33.33"]
+    },
+    {
+      "name": "Yen by 1:2:3",
+      "source": "1000 × 1/6 = 166.67, × 2/6 = 333.33, × 3/6 = 500: floors 166, 333, 500; the yen left goes to the largest remainder (0.67)",
+      "amount": "1000",
+      "currency": "JPY",
+      "ratios": ["1", "2", "3"],
+      "expect": ["167", "333", "500"]
+    },
+    {
+      "name": "Five cents in three",
+      "source": "1.67 cents each: floors 1, 1, 1; two cents left, ties to the earlier parts",
+      "amount": "0.05",
+      "currency": "USD",
+      "ratios": ["1", "1", "1"],
+      "expect": ["0.02", "0.02", "0.01"]
+    },
+    {
+      "name": "Bahraini dinar (three places) by 70:30",
+      "source": "ISO 4217: BHD has 3 minor-unit digits; 10.001 × 0.7 = 7.0007 → 7.000 + leftover",
+      "amount": "10.001",
+      "currency": "BHD",
+      "ratios": ["0.7", "0.3"],
+      "expect": ["7.001", "3.000"]
+    }
+  ],
+  "fx": [
+    {
+      "name": "Deutsche Mark to French franc through the euro",
+      "source": "Council Regulation (EC) No 2866/98 (1 EUR = 1.95583 DEM = 6.55957 FRF) and No 1103/97 art. 4 (convert through the euro, the euro amount rounded to no fewer than 3 decimals): 100 DEM → 51.129 EUR → 335.38 FRF. Without the intermediate rounding it is 335.39.",
+      "amount": "100.00",
+      "from": "DEM",
+      "via": "EUR",
+      "to": "FRF",
+      "fromRate": "1.95583",
+      "toRate": "6.55957",
+      "intermediatePlaces": 3,
+      "expect": "335.38",
+      "expectExact": "335.39"
+    }
+  ]
+}

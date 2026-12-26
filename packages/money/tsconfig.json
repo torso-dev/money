@@ -1,0 +1,10 @@
+{
+  "extends": "@torso/tsconfig/library.json",
+  "compilerOptions": {
+    // The package runs in browsers, Node and React Native, so no platform types in `src`. The
+    // DOM names used for optional features (IndexedDB) are declared where they're used.
+    "lib": ["ES2024"],
+    "types": []
+  },
+  "include": ["src", "tsdown.config.ts", "vitest.config.ts"]
+}

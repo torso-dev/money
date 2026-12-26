@@ -1,0 +1,300 @@
+{
+  "$comment": "Cash rounding rules. `region` is an ISO 3166-1 alpha-2 code, or null for every region using the currency. `increment` is in major units. `since` is when cash totals began to be rounded this way. `mandatory` is whether the law sets the rule, even if buyer and seller can agree otherwise. `tie` is the rounding mode for an amount exactly halfway between two increments. `exactBelow` (optional): totals smaller than this aren't rounded. `neverZero` (optional): a total that would round to nothing rounds up to one increment. `verified`: `cldr-49` rows are checked against cldr-currency-data.json by scripts/datagen.ts, `cited` rows come from the source named, checked in December 2026.",
+  "rules": [
+    {
+      "currency": "CHF",
+      "region": null,
+      "increment": "0.05",
+      "since": "2007-01-01",
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (CHF _cashRounding 5); Swiss National Bank: the 1-centime coin was withdrawn on 2007-01-01, leaving 5 centimes as the smallest coin"
+    },
+    {
+      "currency": "CAD",
+      "region": null,
+      "increment": "0.05",
+      "since": "2013-02-04",
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (CAD _cashRounding 5); Government of Canada: the penny stopped being distributed on 2013-02-04, and cash totals round to the nearest 5 cents"
+    },
+    {
+      "currency": "DKK",
+      "region": null,
+      "increment": "0.50",
+      "since": "2008-10-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (DKK _cashRounding 50); Danish Executive Order 928 of 2008: from 2008-10-01 cash totals round to the nearest 50 øre unless otherwise agreed. It does not say how exactly 25 øre rounds"
+    },
+    {
+      "currency": "SEK",
+      "region": null,
+      "increment": "1",
+      "since": "2010-10-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (SEK _cashDigits 0); Swedish Act 1970:1029: from 2010-10-01 cash totals round to whole kronor unless otherwise agreed, 1-49 öre down and 50-99 öre up"
+    },
+    {
+      "currency": "NOK",
+      "region": null,
+      "increment": "1",
+      "since": "2012-05-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (NOK _cashDigits 0); Norges Bank regulation of 2011: from 2012-05-01 cash totals round to whole kroner, 1-49 øre down and 50-99 øre up"
+    },
+    {
+      "currency": "CZK",
+      "region": null,
+      "increment": "1",
+      "since": "2008-09-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (CZK _cashDigits 0); Czech Consumer Protection Act 634/1992, section 3: cash totals round to the nearest coin, which has been whole koruny since 2008-09-01. It does not say how exactly 50 haléřů rounds"
+    },
+    {
+      "currency": "HUF",
+      "region": null,
+      "increment": "5",
+      "since": "2008-03-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (HUF _digits 0, _cashRounding 5); Hungarian Act III of 2008: from 2008-03-01 cash totals round to the nearest 5 forint, 2.50 and 7.50 up"
+    },
+    {
+      "currency": "AMD",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (AMD _cashDigits 0)"
+    },
+    {
+      "currency": "CRC",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (CRC _cashDigits 0)"
+    },
+    {
+      "currency": "GYD",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (GYD _cashDigits 0)"
+    },
+    {
+      "currency": "MNT",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (MNT _cashDigits 0)"
+    },
+    {
+      "currency": "MUR",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (MUR _cashDigits 0)"
+    },
+    {
+      "currency": "RSD",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (RSD _cashDigits 0)"
+    },
+    {
+      "currency": "TWD",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (TWD _cashDigits 0)"
+    },
+    {
+      "currency": "TZS",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (TZS _cashDigits 0)"
+    },
+    {
+      "currency": "UZS",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (UZS _cashDigits 0)"
+    },
+    {
+      "currency": "MRU",
+      "region": null,
+      "increment": "0.20",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (MRU _cashRounding 20)"
+    },
+    {
+      "currency": "PKR",
+      "region": null,
+      "increment": "1",
+      "since": null,
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cldr-49",
+      "source": "CLDR 49 supplemental currencyData (PKR _cashDigits 0)"
+    },
+    {
+      "currency": "AUD",
+      "region": "AU",
+      "increment": "0.05",
+      "since": "1992-02-01",
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cited",
+      "source": "Royal Australian Mint: the 1- and 2-cent coins were withdrawn from February 1992, and cash totals round to the nearest 5 cents"
+    },
+    {
+      "currency": "NZD",
+      "region": "NZ",
+      "increment": "0.10",
+      "since": "2006-07-31",
+      "mandatory": false,
+      "tie": "halfDown",
+      "verified": "cited",
+      "source": "Reserve Bank of New Zealand: the 5-cent coin was last issued on 2006-07-31 and ceased to be legal tender on 2006-11-01, so cash totals round to 10 cents. How exactly 5 cents rounds is up to the shop; the Retailers Association recommended rounding down, which is the default here"
+    },
+    {
+      "currency": "EUR",
+      "region": "FI",
+      "increment": "0.05",
+      "since": "2002-01-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cited",
+      "exactBelow": "0.03",
+      "source": "Finnish Act 890/2000: from 2002-01-01 cash totals round to the nearest 5 cents unless otherwise agreed, but 1 or 2 cents are not rounded"
+    },
+    {
+      "currency": "EUR",
+      "region": "NL",
+      "increment": "0.05",
+      "since": "2004-09-01",
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cited",
+      "source": "Dutch government: shops may round cash totals to the nearest 5 cents if they say so clearly. The practice began nationwide on 2004-09-01"
+    },
+    {
+      "currency": "EUR",
+      "region": "BE",
+      "increment": "0.05",
+      "since": "2019-12-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cited",
+      "exactBelow": "0.05",
+      "source": "FPS Economy, Belgium: from 2019-12-01 cash totals above 5 cents round to the nearest 5 cents"
+    },
+    {
+      "currency": "EUR",
+      "region": "IE",
+      "increment": "0.05",
+      "since": "2015-10-28",
+      "mandatory": false,
+      "tie": "halfUp",
+      "verified": "cited",
+      "source": "Central Bank of Ireland: voluntary rounding of cash totals to 5 cents from 2015-10-28"
+    },
+    {
+      "currency": "EUR",
+      "region": "IT",
+      "increment": "0.05",
+      "since": "2018-01-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cited",
+      "source": "Italian Decree-Law 50/2017, article 13-quater: from 2018-01-01 cash totals round to the nearest 5 cents"
+    },
+    {
+      "currency": "EUR",
+      "region": "SK",
+      "increment": "0.05",
+      "since": "2022-07-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cited",
+      "neverZero": true,
+      "source": "Slovak Prices Act 18/1996, section 3(4): from 2022-07-01 cash totals round to the nearest 5 cents, but 1 or 2 cents round up to 5"
+    },
+    {
+      "currency": "EUR",
+      "region": "EE",
+      "increment": "0.05",
+      "since": "2025-01-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cited",
+      "exactBelow": "0.03",
+      "source": "Eesti Pank: from 2025-01-01 shops must round cash totals to the nearest 5 cents, but 1 or 2 cents are not rounded"
+    },
+    {
+      "currency": "EUR",
+      "region": "LT",
+      "increment": "0.05",
+      "since": "2025-05-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cited",
+      "exactBelow": "0.05",
+      "source": "Lietuvos bankas: from 2025-05-01 shops must round cash totals to the nearest 5 cents, but totals under 5 cents are not rounded"
+    },
+    {
+      "currency": "ILS",
+      "region": "IL",
+      "increment": "0.10",
+      "since": "2008-01-01",
+      "mandatory": true,
+      "tie": "halfUp",
+      "verified": "cited",
+      "source": "Bank of Israel: the 5-agorot coin ceased to be legal tender on 2008-01-01, and cash totals round to 10 agorot, 1-4 down and 5-9 up"
+    }
+  ]
+}

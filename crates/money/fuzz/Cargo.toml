@@ -1,0 +1,22 @@
+[package]
+name = "torso-money-fuzz"
+version = "0.0.0"
+publish = false
+edition = "2024"
+
+[package.metadata]
+cargo-fuzz = true
+
+# Its own workspace: cargo-fuzz needs nightly, and the main workspace is pinned to stable.
+[workspace]
+
+[dependencies]
+libfuzzer-sys = "0.4.10"
+torso-money = { path = ".." }
+
+[[bin]]
+name = "parse"
+path = "fuzz_targets/parse.rs"
+test = false
+doc = false
+bench = false
