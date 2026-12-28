@@ -1,6 +1,6 @@
 [package]
 name = "torso-money"
-version = "0.2.1"
+version = "0.3.0"
 description = "Exact decimal money maths: rounding, cash rounding, splitting, tax and currency conversion"
 edition.workspace = true
 rust-version.workspace = true
@@ -9,6 +9,7 @@ publish.workspace = true
 
 [dependencies]
 rust_decimal = { workspace = true }
+torso-currency-data.workspace = true
 serde.workspace = true
 thiserror.workspace = true
 

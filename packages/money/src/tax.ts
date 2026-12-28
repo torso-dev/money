@@ -18,8 +18,8 @@ export interface TaxLineInput {
 }
 
 /**
- * How to calculate. `level`: `"line"` rounds each line's tax, `"group"` rounds once per set of
- * rates (the EU's VAT per rate, EN 16931), `"total"` once for the document.
+ * How to calculate. `level`: `"line"` rounds each line's tax, `"group"` rounds once per rate over
+ * the lines that have it (the EU's VAT per rate, EN 16931), `"total"` once for the document.
  */
 export interface TaxPolicy {
   /** Default `"exclusive"`. */

@@ -8,30 +8,12 @@ use std::str::FromStr;
 
 use rust_decimal::Decimal;
 use serde::{Deserialize, Deserializer, Serialize, Serializer};
+use torso_currency_data::CURRENCIES;
 
-use crate::data::{BY_NUMERIC, CURRENCIES};
 use crate::error::{Error, Result};
 
-/// One row of the currency table.
-#[derive(Debug, PartialEq, Eq)]
-pub struct CurrencyInfo {
-    /// The alphabetic code: `EUR`.
-    pub code: &'static str,
-    /// The numeric code: 978. Some withdrawn fund codes have none.
-    pub numeric: Option<u16>,
-    /// The English name ISO 4217 gives.
-    pub name: &'static str,
-    /// Decimal places of the minor unit: 2 for EUR, 0 for JPY, 3 for BHD. `None` where ISO says
-    /// "N.A." (XAU, XDR, XTS, XXX).
-    pub minor_units: Option<u8>,
-    /// Whether `minor_units` comes from CLDR rather than ISO: true for historic currencies, which
-    /// ISO 4217's Table A.3 lists without one.
-    pub minor_units_from_cldr: bool,
-    /// When ISO withdrew it (`YYYY-MM` or `YYYY`), or `None` for a current currency.
-    pub withdrawn: Option<&'static str>,
-    /// ISO 3166 regions (and CLDR's `EU`, `EA`) where it's legal tender today, from CLDR.
-    pub regions: &'static [&'static str],
-}
+/// One row of the currency table, from `torso-currency-data`.
+pub use torso_currency_data::CurrencyInfo;
 
 /// An ISO 4217 currency. Cheap to copy: a reference into the pinned table.
 ///
@@ -44,20 +26,17 @@ pub struct Currency(&'static CurrencyInfo);
 impl Currency {
     /// The currency with this alphabetic code (exactly three upper-case letters).
     pub fn from_code(code: &str) -> Result<Self> {
-        CURRENCIES
-            .binary_search_by(|c| c.code.cmp(code))
-            .map(|i| Self(&CURRENCIES[i]))
-            .map_err(|_| Error::UnknownCurrency(code.to_owned()))
+        torso_currency_data::by_code(code)
+            .map(Self)
+            .ok_or_else(|| Error::UnknownCurrency(code.to_owned()))
     }
 
     /// The currency with this numeric code. A number ISO has reused (532 was ANG and is XCG)
     /// finds the current currency.
     pub fn from_numeric(numeric: u16) -> Result<Self> {
-        let i = BY_NUMERIC.partition_point(|&(n, _)| n < numeric);
-        match BY_NUMERIC.get(i) {
-            Some(&(n, idx)) if n == numeric => Ok(Self(&CURRENCIES[usize::from(idx)])),
-            _ => Err(Error::UnknownCurrency(format!("{numeric:03}"))),
-        }
+        torso_currency_data::by_numeric(numeric)
+            .map(Self)
+            .ok_or_else(|| Error::UnknownCurrency(format!("{numeric:03}")))
     }
 
     /// Every currency in the table, current and historic, by code.

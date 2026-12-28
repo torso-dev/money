@@ -20,3 +20,8 @@ path = "fuzz_targets/parse.rs"
 test = false
 doc = false
 bench = false
+
+# `cargo fuzz run -O` builds this profile: keep overflow checks on, so an arithmetic overflow on
+# hostile input is a finding (debug builds of apps panic on it, release builds compute garbage).
+[profile.release]
+overflow-checks = true

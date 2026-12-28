@@ -20,6 +20,7 @@ import { fileURLToPath } from "node:url";
 
 const pkg = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const root = resolve(pkg, "../..");
+const cargoTargetDir = process.env["CARGO_TARGET_DIR"] ?? join(root, "target");
 const run = (cmd: string, args: string[], cwd = pkg): void => {
   process.stdout.write(`$ ${cmd} ${args.join(" ")}\n`);
   execFileSync(cmd, args, { cwd, stdio: "inherit", env: { ...process.env, RUST_BACKTRACE: "0" } });
@@ -32,7 +33,7 @@ if (!existsSync(ubrn)) {
 
 run(ubrn, ["build", "wasm2", "--config", "ubrn.config.yaml", "--release"]);
 run("cargo", ["build", "-p", "torso-money-ffi"], root);
-const lib = readdirSync(join(root, "target", "debug")).find((f) =>
+const lib = readdirSync(join(cargoTargetDir, "debug")).find((f) =>
   /^libtorso_money_ffi\.(so|dylib|dll)$/.test(f),
 );
 if (!lib) {
@@ -46,5 +47,5 @@ run(ubrn, [
   "all",
   "--config",
   "ubrn.config.yaml",
-  join(root, "target", "debug", lib),
+  join(cargoTargetDir, "debug", lib),
 ]);

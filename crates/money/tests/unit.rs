@@ -495,6 +495,65 @@ fn tax_invariants_hold_for_credit_lines() {
 }
 
 #[test]
+fn tax_rounds_half_up_by_default() {
+    // 0.125 of tax: half-up gives 0.13, half-even 0.12.
+    let r = tax::single(&m("2.50", "EUR"), &[vat("5")], &TaxPolicy::default()).unwrap();
+    assert_eq!(r.tax.amount_string(), "0.13");
+    let p: TaxPolicy = serde_json::from_str("{}").unwrap();
+    assert_eq!(p, TaxPolicy::default());
+    assert_eq!(p.mode, RoundingMode::HalfUp);
+}
+
+#[test]
+fn group_rounding_is_per_rate_across_lines_with_other_rates() {
+    // Each line's exact VAT is 0.005; one line also carries a second rate. Per rate, the VAT is
+    // 0.01 once, not 0.01 per distinct list of rates.
+    let rates = [vat("5"), TaxRate::new("levy", d("0"))];
+    let lines = [
+        TaxLine {
+            amount: m("0.10", "EUR"),
+            rates: vec!["vat".into()],
+        },
+        TaxLine {
+            amount: m("0.10", "EUR"),
+            rates: vec!["vat".into(), "levy".into()],
+        },
+    ];
+    let policy = TaxPolicy {
+        level: RoundingLevel::Group,
+        ..TaxPolicy::default()
+    };
+    let r = calculate(&lines, &rates, &policy).unwrap();
+    assert_eq!(r.rates[0].tax.amount_string(), "0.01");
+    assert_eq!(r.tax.amount_string(), "0.01");
+    assert_eq!(
+        r.lines[0].tax.add(&r.lines[1].tax).unwrap().amount_string(),
+        "0.01"
+    );
+    // Inclusive, and with different coefficients for the same rate (a compound rate after it on
+    // one line only).
+    let rates = [vat("5"), TaxRate::compound("excise", d("10"))];
+    let lines = [
+        TaxLine {
+            amount: m("0.10", "EUR"),
+            rates: vec!["vat".into()],
+        },
+        TaxLine {
+            amount: m("0.10", "EUR"),
+            rates: vec!["excise".into(), "vat".into()],
+        },
+    ];
+    for prices in [Prices::Exclusive, Prices::Inclusive] {
+        let r = calculate(&lines, &rates, &TaxPolicy { prices, ..policy }).unwrap();
+        for l in &r.lines {
+            assert_eq!(l.net.add(&l.tax).unwrap(), l.gross);
+        }
+        let rate_sum = Money::sum(cur("EUR"), r.rates.iter().map(|x| &x.tax)).unwrap();
+        assert_eq!(rate_sum.amount(), r.tax.amount(), "{prices:?}");
+    }
+}
+
+#[test]
 fn tax_errors() {
     let p = TaxPolicy::default();
     assert!(calculate(&[], &[], &p).is_err());
@@ -526,6 +585,23 @@ fn tax_json_policy() {
 }
 
 // ---------- FX ----------
+
+#[test]
+fn rate_json_is_checked() {
+    let ok: Rate = serde_json::from_str(r#"{"base":"EUR","quote":"USD","rate":"1.0832"}"#).unwrap();
+    assert_eq!(ok, Rate::new(cur("EUR"), cur("USD"), d("1.0832")).unwrap());
+    assert_eq!(
+        serde_json::from_str::<Rate>(&serde_json::to_string(&ok).unwrap()).unwrap(),
+        ok
+    );
+    for bad in [
+        r#"{"base":"EUR","quote":"USD","rate":"0"}"#,
+        r#"{"base":"EUR","quote":"USD","rate":"-1.08"}"#,
+        r#"{"base":"EUR","quote":"EUR","rate":"1"}"#,
+    ] {
+        assert!(serde_json::from_str::<Rate>(bad).is_err(), "{bad}");
+    }
+}
 
 #[test]
 fn conversion() {

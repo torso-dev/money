@@ -1,4 +1,4 @@
-# Swift and Kotlin (scripts/money-bindings.sh). React Native and the web use ubrn
+# Swift and Kotlin (scripts/uniffi-bindings.sh money). React Native and the web use ubrn
 # (packages/money/ubrn.config.yaml) and ignore this file.
 [bindings.kotlin]
 package_name = "dev.torso.money"

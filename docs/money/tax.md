@@ -31,11 +31,12 @@ the totals.
 `level` is where tax is rounded, which can change the total by a cent or more:
 
 - `"line"` rounds the tax on each line, as many receipts do.
-- `"group"` adds up the lines with the same rates and rounds once for each group. Use it for EU
-  invoices, which show the VAT for each rate (Directive 2006/112/EC article 226, EN 16931).
+- `"group"` rounds once for each rate, over every line that has it (a line with two rates counts
+  towards both). Use it for EU invoices, which show the VAT for each rate (Directive 2006/112/EC
+  article 226, EN 16931).
 - `"total"` rounds once for the whole document.
 
-For three lines of 0.33 at 19%, the tax is 0.18 per line and 0.19 per group. With `"group"` and
+For three lines of 0.33 at 19%, the tax is 0.18 per line and 0.19 per rate. With `"group"` and
 `"total"`, the rounded tax is then shared out over the lines, so they still add up.
 [`vat-invoice.ts`](../../packages/money/examples/vat-invoice.ts) compares the two on an invoice.
 

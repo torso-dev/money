@@ -19,6 +19,7 @@ serde_json = { version = "1.0.154", features = ["raw_value"] }
 thiserror = "2.0.21"
 torso-cli-support = { path = "crates/cli-support" }
 torso-money = { path = "crates/money" }
+torso-currency-data = { path = "crates/currency-data" }
 uniffi = "=0.31.2"
 uniffi-runtime-wasm = "0.31.0-8"
 uniffi_core = { version = "=0.31", default-features = false }

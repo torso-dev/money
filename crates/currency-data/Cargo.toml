@@ -1,0 +1,11 @@
+[package]
+name = "torso-currency-data"
+version = "0.1.0"
+description = "The ISO 4217 currency table Torso Money reads: codes, numeric codes, minor units, historic currencies and where each is legal tender"
+edition.workspace = true
+rust-version.workspace = true
+license = "MIT"
+publish.workspace = true
+
+[lints]
+workspace = true

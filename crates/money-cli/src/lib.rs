@@ -89,7 +89,7 @@ impl From<Mode> for RoundingMode {
 enum Level {
     /// Round the tax on each line.
     Line,
-    /// Round once per group of lines with the same rates (per VAT rate).
+    /// Round once per rate, over the lines that have it (the EU's VAT per rate).
     Group,
     /// Round once, on the whole invoice.
     Total,

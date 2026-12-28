@@ -447,12 +447,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "torso-currency-data"
+version = "0.1.0"
+
+[[package]]
 name = "torso-money"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "rust_decimal",
  "serde",
  "thiserror",
+ "torso-currency-data",
 ]
 
 [[package]]

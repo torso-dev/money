@@ -9,10 +9,10 @@
 //!
 //! - [`RoundingLevel::Line`]: each line's tax is rounded, and totals are sums of rounded lines.
 //!   Receipts and many POS systems.
-//! - [`RoundingLevel::Group`]: lines with the same rates are summed first and tax is computed and
-//!   rounded once per group: the EU's "VAT amount per rate" (VAT Directive 2006/112/EC art. 226(8)
-//!   and (10), EN 16931 BG-23). The group tax is then allocated back over its lines by largest
-//!   remainder, so lines still add up.
+//! - [`RoundingLevel::Group`]: tax is computed and rounded once per rate, on every line that
+//!   carries it: the EU's "VAT amount per rate" (VAT Directive 2006/112/EC art. 226(8) and (10),
+//!   EN 16931 BG-23). A line with several rates counts towards each. Each rate's tax is then
+//!   allocated back over its lines by largest remainder, so lines still add up.
 //! - [`RoundingLevel::Total`]: tax is rounded once, on the whole document, and allocated over
 //!   rates and then lines.
 //!
@@ -90,14 +90,14 @@ pub enum RoundingLevel {
     /// Per line.
     #[default]
     Line,
-    /// Per group of lines with the same rates (per VAT rate).
+    /// Once per rate, over the lines that carry it (the EU's VAT amount per rate).
     Group,
     /// Once, on the total.
     Total,
 }
 
-/// How to calculate tax.
-#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize, Default)]
+/// How to calculate tax. The default is exclusive prices, rounded per line, half-up.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
 #[serde(rename_all = "camelCase")]
 pub struct TaxPolicy {
     /// Whether line amounts include tax.
@@ -106,10 +106,29 @@ pub struct TaxPolicy {
     /// Where tax is rounded.
     #[serde(default)]
     pub level: RoundingLevel,
-    /// How tax amounts round to the minor unit. Defaults to half-even; most VAT administrations
-    /// and EN 16931 implementations use half-up (`HalfUp`), so set it.
-    #[serde(default)]
+    /// How tax amounts round to the minor unit. Defaults to half-up ([`RoundingMode::HalfUp`]),
+    /// which most VAT administrations and EN 16931 implementations use.
+    #[serde(default = "TaxPolicy::default_mode")]
     pub mode: RoundingMode,
+}
+
+impl TaxPolicy {
+    /// [`TaxPolicy::mode`]'s default: half-up.
+    pub const DEFAULT_MODE: RoundingMode = RoundingMode::HalfUp;
+
+    const fn default_mode() -> RoundingMode {
+        Self::DEFAULT_MODE
+    }
+}
+
+impl Default for TaxPolicy {
+    fn default() -> Self {
+        Self {
+            prices: Prices::default(),
+            level: RoundingLevel::default(),
+            mode: Self::DEFAULT_MODE,
+        }
+    }
 }
 
 /// A line to tax: its amount (after any line discount) and the ids of its rates, in order.
@@ -306,14 +325,7 @@ pub fn calculate(lines: &[TaxLine], rates: &[TaxRate], policy: &TaxPolicy) -> Re
                 );
             }
             let group_tax: Vec<Vec<Decimal>> = if policy.level == RoundingLevel::Group {
-                cells
-                    .iter()
-                    .map(|g| {
-                        g.iter()
-                            .map(|(n, d)| round(n, d))
-                            .collect::<Result<Vec<_>>>()
-                    })
-                    .collect::<Result<_>>()?
+                per_rate_tax(&groups, &cells, lines, &coeffs, places, policy.mode)?
             } else {
                 // Round the grand total once, exactly, then share it over the (group, rate)
                 // cells by their (closely approximated) exact amounts.
@@ -418,6 +430,60 @@ pub fn calculate(lines: &[TaxLine], rates: &[TaxRate], policy: &TaxPolicy) -> Re
         tax,
         gross,
     })
+}
+
+/// [`RoundingLevel::Group`]: each rate's tax rounded once over every (group, rate) cell that
+/// carries it, then shared back over those cells. Groups with the same coefficients for the rate
+/// (the usual case) share by amount, exactly; otherwise by their closely approximated exact taxes.
+fn per_rate_tax(
+    groups: &[Vec<usize>],
+    cells: &[Vec<(Vec<Decimal>, Vec<Decimal>)>],
+    lines: &[TaxLine],
+    coeffs: &[(Vec<Decimal>, Decimal)],
+    places: u32,
+    mode: RoundingMode,
+) -> Result<Vec<Vec<Decimal>>> {
+    let currency = lines[0].amount.currency();
+    // Each rate's cells, as (group, position of the rate on the group's lines).
+    let mut by_rate: BTreeMap<&str, Vec<(usize, usize)>> = BTreeMap::new();
+    for (g, members) in groups.iter().enumerate() {
+        for (k, id) in lines[members[0]].rates.iter().enumerate() {
+            by_rate.entry(id.as_str()).or_default().push((g, k));
+        }
+    }
+    let mut out: Vec<Vec<Decimal>> = cells.iter().map(|g| vec![Decimal::ZERO; g.len()]).collect();
+    for at in by_rate.values() {
+        let terms: Vec<(Vec<Decimal>, Vec<Decimal>)> =
+            at.iter().map(|&(g, k)| cells[g][k].clone()).collect();
+        let total = wide::sum_ratios_round(&terms, places, mode)?;
+        let coefficient = |&(g, k): &(usize, usize)| {
+            let (cs, f) = &coeffs[groups[g][0]];
+            (cs[k], *f)
+        };
+        let same = at.iter().all(|c| coefficient(c) == coefficient(&at[0]));
+        let weights = if same {
+            at.iter()
+                .map(|&(g, _)| wide::sum(groups[g].iter().map(|&i| lines[i].amount.amount())))
+                .collect::<Result<Vec<_>>>()?
+        } else {
+            terms
+                .iter()
+                .map(|(n, d)| {
+                    wide::ratio_round(n, d, 6, RoundingMode::HalfEven)
+                        .or_else(|_| wide::ratio_round(n, d, 0, RoundingMode::HalfEven))
+                })
+                .collect::<Result<Vec<_>>>()?
+        };
+        let parts = share(
+            Money::new(total, currency),
+            &weights,
+            Some("cannot share a tax over lines that net to zero"),
+        )?;
+        for (&(g, k), p) in at.iter().zip(parts) {
+            out[g][k] = p;
+        }
+    }
+    Ok(out)
 }
 
 /// Shares `total` over `weights` by largest remainder; all zeros when `total` is zero.

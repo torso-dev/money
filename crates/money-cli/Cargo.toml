@@ -1,6 +1,6 @@
 [package]
 name = "torso-money-cli"
-version = "0.2.1"
+version = "0.3.0"
 description = "torso-money: exact money maths on the command line"
 edition.workspace = true
 rust-version.workspace = true

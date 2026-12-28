@@ -25,9 +25,9 @@ use crate::rounding::{
 };
 use crate::wide;
 
-/// An exchange rate: 1 `base` = `rate` `quote`.
+/// An exchange rate: 1 `base` = `rate` `quote`. Deserializing checks it as [`Rate::new`] does.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash, Serialize, Deserialize)]
-#[serde(rename_all = "camelCase")]
+#[serde(rename_all = "camelCase", try_from = "UncheckedRate")]
 pub struct Rate {
     /// The currency being priced.
     pub base: Currency,
@@ -36,6 +36,23 @@ pub struct Rate {
     /// How much `quote` one `base` buys. Positive.
     #[serde(with = "rust_decimal::serde::str")]
     pub rate: Decimal,
+}
+
+/// [`Rate`]'s serialized form, before [`Rate::new`]'s checks.
+#[derive(Deserialize)]
+#[serde(rename_all = "camelCase")]
+struct UncheckedRate {
+    base: Currency,
+    quote: Currency,
+    #[serde(with = "rust_decimal::serde::str")]
+    rate: Decimal,
+}
+
+impl TryFrom<UncheckedRate> for Rate {
+    type Error = Error;
+    fn try_from(r: UncheckedRate) -> Result<Self> {
+        Self::new(r.base, r.quote, r.rate)
+    }
 }
 
 impl Rate {

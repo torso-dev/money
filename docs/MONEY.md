@@ -24,8 +24,9 @@ deciding whether to use it.
 
 ## Data
 
-The currency table is a few kilobytes, compiled in. `crates/money/scripts/datagen.ts` generates it
-from ISO 4217 and Unicode CLDR 49. Where they disagree about a current currency's minor units, it uses
+The currency table is a few kilobytes, compiled in. It lives in its own dependency-free crate,
+`crates/currency-data`. `crates/money/scripts/datagen.ts`
+generates it from ISO 4217 and Unicode CLDR 49. Where they disagree about a current currency's minor units, it uses
 ISO's: HUF has 2 in ISO and 0 in CLDR.
 
 `crates/money/data/cash-rounding.json` has the cash rounding rules. The generator fails if one marked
